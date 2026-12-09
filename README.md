@@ -1,6 +1,6 @@
-Copyright (C) 2023 Keith Thompson
+Copyright (C) 2026 Keith Thompson
 
-This is `index-tree`, written by Keith Thompson, Keith.S.Thompson@gmail.com
+This is `index-tree`, written by Keith Thompson <Keith.S.Thompson@gmail.com>
 
 `index-tree` is released under GPL version 2 or later.  See the
 header comments in `index-tree` and the file `COPYING`.
@@ -22,6 +22,7 @@ Options:
      Options may be abbreviated uniquely
      -help          Show this message and exit.
      -man           Show man page
+     -directory     Directory name (default is .index)
      -skip-rcs      Ignore any RCS directories and their contents
      -skip-cvs      Ignore any CVS directories and their contents
      -skip-svn      Ignore any .svn directories and their contents

@@ -18,10 +18,6 @@
 - Add an option to continue processing after some errors (I'm actually
   not quite sure what I meant by this).
 
-- Add an option to build the .index directory in a specified location
-  outside the index tree; useful for read-only and/or shared directory
-  trees.
-
 - Add an option similar to `find`'s `-xdev`, to restrict the search
   to a single filesystem.
 
